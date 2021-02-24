@@ -44,6 +44,8 @@ Now just add the following to any place you want the breadcrumbs to be.
 Yup, we can alter the current breadcrumb and any other we like. We will use `QBreadcrumsService` to do that:
 
 ```ts
+import { QBreadcrumbsService } from '@qbitartifacts/qbit-kit-ng';
+
 class AppComponent {
   constructor(public breadcrumbs$: QBreadcrumbsService) {}
 
