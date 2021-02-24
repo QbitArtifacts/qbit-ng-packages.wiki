@@ -1,3 +1,3 @@
 ### List of services
 
-* TODO
+* [QEventsService](https://github.com/QbitArtifacts/qbit-ng-packages/wiki/qbit-kit-ng:-QEventsService)
