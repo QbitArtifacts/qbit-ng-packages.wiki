@@ -4,11 +4,11 @@ Service used to show a snack bar with a message.
 
 ### Import
 ```ts
-import { QSnackBar } from '@qbitartifacts/qbit-kit-ng';
+import { QSnackBarModule } from '@qbitartifacts/qbit-kit-ng';
 
 // app.module.ts
 {
-  providers: [QSnackBar]
+  imports: [QSnackBarModule]
 }
 ``` 
 
@@ -23,9 +23,7 @@ class AppComponent {
     this.snackbar$.open(
       'New Crumb Title',
       'OK',
-    ).subscribe(() => {
-
-    });
+    );
   }
 }
 ```
