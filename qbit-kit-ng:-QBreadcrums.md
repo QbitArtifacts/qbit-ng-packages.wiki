@@ -12,7 +12,7 @@ The component in charge of rendering breadcrumbs.
 import { QBreadcrumbsModule } from '@qbitartifacts/qbit-kit-ng';
 ```
 
-### Add it to your `app.module.ts`
+### Add the module to your `app.module.ts`
 ```ts
 {
   imports: [QBreadcrumbsModule]
