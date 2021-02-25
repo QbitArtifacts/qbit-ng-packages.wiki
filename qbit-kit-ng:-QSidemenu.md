@@ -104,7 +104,7 @@ export interface QSidemenuItem {
 }
 ```
 
-#### Custom Key-Value
+#### Custom Key-Value
 ```ts
 {
     name: 'panel_version',
