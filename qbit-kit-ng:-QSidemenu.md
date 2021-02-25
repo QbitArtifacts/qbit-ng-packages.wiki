@@ -24,7 +24,7 @@ import { QSidemenuModule } from '@qbitartifacts/qbit-kit-ng';
 <qbit-sidemenu></qbit-sidemenu>
 ```
 
-### Define the items
+### Define the items
 Now create the list of items that the menu should render, there are various types of items, see [examples](#items-examples)
 
 ```ts
@@ -49,6 +49,17 @@ providers: [
       useValue: SIDEMENU_ITEMS,
     },
 ]
+```
+
+### Using the service
+#### Toggling menu
+With the service we can open/close and toggle sidemenu:
+```ts
+constructor(public sidemenu: QSidemenuService) {
+    this.sidemenu.open();
+    this.sidemenu.closed();
+    this.sidemenu.toggle();
+}
 ```
 
 
