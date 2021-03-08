@@ -18,17 +18,20 @@ import { QBreadcrumbsModule } from '@qbitartifacts/qbit-kit-ng';
   imports: [QBreadcrumbsModule]
 }
 ```
+> If you are developing for QBitArtifacts, using the BaseNgPanel template, you must add this to `shared.module.ts`
 
 ### Setting up breadcrumbs in routes
-This is how we should set up our routes, breadcrumbs service will use `data.breadcrumb` as the label for that specific route.
-```js
+Now we must tell breadcrumbs what title each page has. For this we should update our routes, breadcrumbs service will use `data.breadcrumb` from the route, as the label for that specific route.
+
+Add `data.breadcrumb` to each route that you want to have breadcrumbs:
+```diff
 {
     path: ':id',
     component: InstanceComponent,
     canActivate: InstanceComponent.guards,
-    data: {
-        breadcrumb: 'Instance',
-    },
++    data: {
++        breadcrumb: 'Instance',
++    },
 },
 ```
 
