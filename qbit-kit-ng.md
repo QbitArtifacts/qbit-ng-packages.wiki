@@ -6,6 +6,8 @@ This package offers a variety of components, services, and utilities used in mos
 ### **QBit**
   * [QBreadcrums](https://github.com/QbitArtifacts/qbit-ng-packages/wiki/qbit-kit-ng:-QBreadcrums)
   * [QSidemenu](https://github.com/QbitArtifacts/qbit-ng-packages/wiki/qbit-kit-ng:-QSidemenu)
+  * [QTableHeader](https://github.com/QbitArtifacts/qbit-ng-packages/wiki/qbit-kit-ng:-QTableHeader)
+
 ### **SuperAdmin**
   * [AccountSelector]()
   * [AdminAccountSelector]()
